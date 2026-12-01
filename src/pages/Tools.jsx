@@ -27,7 +27,7 @@ import {
 import { BRANCHES, HOSTELS, YEARS } from '../data/campus'
 import { coursesOf, currentSession, filterSessionsByGroup, nextSession, useBoard } from '../lib/board'
 import { currentMeal, menuFor } from '../data/mess'
-import { dayCode, fmtRange, minutesNow } from '../lib/time'
+import { dayCode, fmtRange, minutesNow, todayISO } from '../lib/time'
 import {
   PLACEMENT_CHECKLIST,
   TRANSPORT,
@@ -78,7 +78,7 @@ function SkipGuard() {
 
   const live = currentSession(sessions, day, mins)
   const next = nextSession(sessions, day, mins)
-  const meal = currentMeal(mins)
+  const meal = currentMeal(mins, day, todayISO(now))
   const menu = menuFor(profile.hostel, day)
   const mealItems = (menu[meal.key]?.items ?? []).slice(0, 2).join(', ')
 

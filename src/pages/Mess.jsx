@@ -21,9 +21,9 @@ import {
 import Shell from '../components/Shell'
 import { Field, Modal, Panel } from '../ui'
 import { HOSTELS, hostelName } from '../data/campus'
-import { MEALS, hasHostelMenu, isLiveMeal, menuFor } from '../data/mess'
+import { MEALS, hasHostelMenu, isLiveMeal, mealsForDay, menuFor } from '../data/mess'
 import { useMessOverrides, usePantry, useProfile } from '../lib/storage'
-import { DAYS_7, dayCode, minutesNow } from '../lib/time'
+import { DAYS_7, dayCode, minutesNow, todayISO } from '../lib/time'
 
 /* ------------------------------------------------------------- Haptics ---------------- */
 
@@ -69,14 +69,14 @@ function formatDuration(mins) {
   return m > 0 ? `${h}H ${m}M` : `${h}H`
 }
 
-function generateShareText(hostel, dayName, dayMenu) {
+function generateShareText(hostel, dayName, dayMenu, meals = MEALS) {
   const lines = [
     `🍽️ NITKKR MESS MENU · ${hostelName(hostel).toUpperCase()}`,
     `📅 ${dayName} SCHEDULE`,
     '────────────────────────',
   ]
 
-  MEALS.forEach((m) => {
+  meals.forEach((m) => {
     const mData = dayMenu[m.key]
     const items = Array.isArray(mData) ? mData : mData?.items ?? []
     const extra = !Array.isArray(mData) ? mData?.extra : null
@@ -636,6 +636,7 @@ export default function Mess() {
   const { overrides, updateMeal, resetHostel, isCustomised } = useMessOverrides(profile.hostel)
 
   const today = dayCode()
+  const todayDateIso = todayISO()
   const [day, setDay] = useState(today)
   const [view, setView] = useState('day') // 'day' | 'week'
   const [editing, setEditing] = useState(false)
@@ -648,11 +649,16 @@ export default function Mess() {
     return menuFor(profile.hostel, day, overrides)
   }, [profile.hostel, day, overrides])
 
+  const dayMeals = useMemo(
+    () => mealsForDay(day, day === today ? todayDateIso : null),
+    [day, today, todayDateIso],
+  )
+
   const currentMins = minutesNow()
 
   function handleShare() {
     triggerHaptic()
-    const text = generateShareText(profile.hostel, day, menu)
+    const text = generateShareText(profile.hostel, day, menu, dayMeals)
     if (typeof navigator !== 'undefined' && navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(() => {
         setCopiedToast(true)
@@ -923,7 +929,7 @@ export default function Mess() {
           <div className="space-y-3 sm:space-y-4">
             {/* 3 HERO MEAL CARDS (GRID OF 3 COLUMNS) */}
             <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3 sm:gap-4">
-              {MEALS.map((meal) => {
+              {dayMeals.map((meal) => {
                 const isLive = day === today && isLiveMeal(meal, currentMins)
                 const mealData = menu[meal.key]
                 return (

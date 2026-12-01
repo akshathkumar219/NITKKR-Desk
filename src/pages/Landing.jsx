@@ -301,8 +301,8 @@ function HeroMiniCalendar({ events, getCatStyle }) {
 
 
 
-function MessWidget({ mins, day, profile }) {
-  const nextInfo = useMemo(() => getNextMealInfo(mins, day), [mins, day])
+function MessWidget({ mins, day, dateIso, profile }) {
+  const nextInfo = useMemo(() => getNextMealInfo(mins, day, dateIso), [mins, day, dateIso])
   const [selectedMealKey, setSelectedMealKey] = useState(null)
   const { overrides } = useMessOverrides(profile.hostel)
 
@@ -579,7 +579,7 @@ export default function Landing() {
   const day = dayCode(now)
   const live = todayNoClass ? null : currentSession(effectiveSessions, day, mins)
   const next = todayNoClass ? null : nextSession(effectiveSessions, day, mins)
-  const nextMealInfo = useMemo(() => getNextMealInfo(mins, day), [mins, day])
+  const nextMealInfo = useMemo(() => getNextMealInfo(mins, day, todayDateStr), [mins, day, todayDateStr])
   const meal = nextMealInfo.meal
   const signal = signalFor({ live, next, noClass: todayNoClass })
 
@@ -1073,7 +1073,7 @@ export default function Landing() {
 
             {/* Mobile Only: Next Meal */}
             <div className="lg:hidden flex-1 flex flex-col min-h-[260px]">
-              <MessWidget mins={mins} day={day} profile={profile} />
+              <MessWidget mins={mins} day={day} dateIso={todayDateStr} profile={profile} />
             </div>
 
             {/* Desktop Only: Student To-Dos */}

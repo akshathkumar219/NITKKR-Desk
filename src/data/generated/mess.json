@@ -270,16 +270,19 @@
     "MON": {
       "breakfast": {
         "items": [
-          "Allu Pyaj Parantha",
+          "Poha",
           "Tea",
-          "Bread with Butter / Jam / Tomato Sauce"
+          "1 Apple",
+          "Sprouts",
+          "Bread",
+          "Butter / Jam / Sauce / Achaar"
         ],
         "extra": "Milk"
       },
       "lunch": {
         "items": [
-          "Gajar Matar",
-          "Allo Soyabin",
+          "Gajar Matar (Dry)",
+          "Arhar Dal",
           "Rice",
           "Dahi",
           "Chapati",
@@ -289,6 +292,39 @@
           "Fry Mirch"
         ],
         "extra": "Milk, Ice Cream"
+      },
+      "dinner": {
+        "items": [
+          "Aloo Methi",
+          "Plain Rice",
+          "Chapati",
+          "Moong Sabut Dal",
+          "Salad"
+        ],
+        "extra": "Milk"
+      }
+    },
+    "TUE": {
+      "breakfast": {
+        "items": [
+          "Allu Pyaj Parantha",
+          "Tea",
+          "Bread with Butter / Jam / Tomato Sauce"
+        ],
+        "extra": "Milk"
+      },
+      "lunch": {
+        "items": [
+          "Aloo Ghobi",
+          "Dal Channa-Chilka",
+          "Fried Rice",
+          "Achar",
+          "Dahi",
+          "Chapati",
+          "Papad",
+          "Fry Mirch"
+        ],
+        "extra": "Milk"
       },
       "dinner": {
         "items": [
@@ -302,86 +338,14 @@
         "extra": "Milk, Gulab Jamun"
       }
     },
-    "TUE": {
-      "breakfast": {
-        "items": [
-          "Poha",
-          "Coffee",
-          "2 Banana",
-          "Sprouts",
-          "Bread",
-          "Butter / Jam / Sauce / Achaar"
-        ],
-        "extra": "Milk"
-      },
-      "lunch": {
-        "items": [
-          "Aloo Ghobi",
-          "Dal Channa-Chilka",
-          "Biryani Rice",
-          "Achar",
-          "Dahi",
-          "Chapati",
-          "Papad",
-          "Fry Mirch"
-        ],
-        "extra": "Milk"
-      },
-      "dinner": {
-        "items": [
-          "Chana Masala",
-          "Dahi Bhalle",
-          "Chana Chilka Dal",
-          "Rice",
-          "Chapati",
-          "Salad",
-          "Lemon"
-        ],
-        "extra": "Milk"
-      }
-    },
     "WED": {
       "breakfast": {
         "items": [
-          "Methi Paratha / Gobhi Paratha",
-          "Green Chatni",
+          "Mayo Sandwich",
+          "2 Banana",
+          "Sprouts",
           "Tea",
-          "Bread",
-          "Achaar / Butter / Jam / Sauce"
-        ],
-        "extra": "Milk"
-      },
-      "lunch": {
-        "items": [
-          "Matar Masroom",
-          "Fried Rice",
-          "Dahi",
-          "Chapati",
-          "Salad Gajar",
-          "Fry Mirch"
-        ],
-        "extra": "Milk, Ice Cream"
-      },
-      "dinner": {
-        "items": [
-          "Manchurian",
-          "Suji / Gajar Halwa (Desi Ghee)",
-          "Rice",
-          "Chapati",
-          "Moong Sabut Dal",
-          "Salad"
-        ],
-        "extra": "Milk"
-      }
-    },
-    "THU": {
-      "breakfast": {
-        "items": [
-          "Fruit (Apple / 2 Banana)",
-          "Macroni",
-          "Bread",
-          "Jam / Achaar / Butter",
-          "Coffee"
+          "Bread with Butter / Jam / Achaar"
         ],
         "extra": "Milk"
       },
@@ -396,11 +360,46 @@
           "Boondi Rayta",
           "Fry Mirch"
         ],
+        "extra": "Milk, Ice Cream"
+      },
+      "dinner": {
+        "items": [
+          "Aloo Patta Gobi Veg",
+          "Chapati",
+          "Dal Makhani",
+          "Rice",
+          "Salad",
+          "Gajar Halwa (Desi Ghee)"
+        ],
+        "extra": "Milk"
+      }
+    },
+    "THU": {
+      "breakfast": {
+        "items": [
+          "Methi Paratha / Gobhi Paratha",
+          "Green Chatni",
+          "Tea",
+          "Bread",
+          "Achaar / Butter / Jam / Sauce"
+        ],
+        "extra": "Milk"
+      },
+      "lunch": {
+        "items": [
+          "Kadhi Pakoda",
+          "Massar Sabut",
+          "Veg Rice",
+          "Dahi",
+          "Chapati",
+          "Salad Gajar",
+          "Fry Mirch"
+        ],
         "extra": "Milk"
       },
       "dinner": {
         "items": [
-          "Chili Paneer",
+          "Chili Paneer / Paneer Bhurji",
           "Moong Malka Dal",
           "Chapati",
           "Rice",
@@ -412,10 +411,12 @@
     "FRI": {
       "breakfast": {
         "items": [
-          "Mayo Sandwich",
-          "Sprouts",
-          "Tea",
-          "Bread with Butter / Jam / Achaar"
+          "Fruit (Apple - 1 Pc)",
+          "Macaroni",
+          "Upma",
+          "Bread",
+          "Jam / Achaar / Butter",
+          "Tea"
         ],
         "extra": "Milk"
       },
@@ -446,10 +447,8 @@
     "SAT": {
       "breakfast": {
         "items": [
-          "Bread Pakoda",
-          "2 Banana",
-          "Coffee",
-          "Upma",
+          "Paneer Paratha",
+          "Tea",
           "Sprouts",
           "Bread",
           "Achaar / Butter / Jam / Sauce"
@@ -459,8 +458,8 @@
       "lunch": {
         "items": [
           "Allo Bhujiya",
-          "Kadhi Pakoda",
-          "Veg Rice",
+          "Black Chana",
+          "Rice",
           "Chapati",
           "Salad Gajar",
           "Muli",
@@ -471,13 +470,15 @@
       },
       "dinner": {
         "items": [
-          "Matar Paneer / Palak Paneer",
-          "Arhar",
-          "Chapati",
+          "Chana Masala",
+          "Aloo Tikki",
+          "Dal Makhani",
           "Rice",
-          "Salad"
+          "Chapati",
+          "Salad",
+          "Lemon"
         ],
-        "extra": "Milk, Milkcake"
+        "extra": "Milk"
       }
     },
     "SUN": {
@@ -499,18 +500,17 @@
           "Salad Gajar",
           "Fry Mirch"
         ],
-        "extra": "Milk, Ice Cream"
+        "extra": "Milk"
       },
       "dinner": {
         "items": [
-          "Mix Veg",
+          "Matar Paneer / Palak Paneer",
+          "Arhar",
           "Chapati",
-          "Dal Makhani",
           "Rice",
-          "Salad",
-          "Jalebi"
+          "Salad"
         ],
-        "extra": "Milk"
+        "extra": "Milk, Milkcake"
       }
     }
   },

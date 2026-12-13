@@ -377,9 +377,9 @@
     "THU": {
       "breakfast": {
         "items": [
-          "Methi Paratha / Gobhi Paratha",
-          "Green Chatni",
+          "Paneer Paratha",
           "Tea",
+          "Sprouts",
           "Bread",
           "Achaar / Butter / Jam / Sauce"
         ],
@@ -390,7 +390,6 @@
           "Kadhi Pakoda",
           "Massar Sabut",
           "Veg Rice",
-          "Dahi",
           "Chapati",
           "Salad Gajar",
           "Fry Mirch"
@@ -415,6 +414,7 @@
           "Macaroni",
           "Upma",
           "Bread",
+          "Nariyal Chatni",
           "Jam / Achaar / Butter",
           "Tea"
         ],
@@ -447,11 +447,10 @@
     "SAT": {
       "breakfast": {
         "items": [
-          "Paneer Paratha",
-          "Tea",
-          "Sprouts",
-          "Bread",
-          "Achaar / Butter / Jam / Sauce"
+          "Besan Chilla",
+          "Green Chatney",
+          "Nariyal Chatney",
+          "Bread with Butter / Jam / Achaar"
         ],
         "extra": "Milk"
       },
@@ -464,7 +463,8 @@
           "Salad Gajar",
           "Muli",
           "Friers",
-          "Fry Mirch"
+          "Fry Mirch",
+          "Curd"
         ],
         "extra": "Milk"
       },
@@ -484,10 +484,11 @@
     "SUN": {
       "breakfast": {
         "items": [
-          "Besan Chilla",
-          "Green Chatney",
-          "Nariyal Chatney",
-          "Bread with Butter / Jam / Achaar"
+          "Methi Paratha / Gobhi Paratha",
+          "Green Chatni",
+          "Tea",
+          "Bread",
+          "Achaar / Butter / Jam / Sauce"
         ],
         "extra": "Milk"
       },
